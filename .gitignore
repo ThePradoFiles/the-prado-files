@@ -1,0 +1,17 @@
+# Private credentials and API keys
+credentials/
+.env
+token.json
+client_secret.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Temporary files
+*.tmp
+*.log
+
+# Generate media
+audio/
+video/ 
